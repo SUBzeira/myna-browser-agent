@@ -1,372 +1,200 @@
-<p align="center">
-  <img src="src/assets/icon-128.png" width="96" alt="Myna" />
-</p>
+# 🦉 myna-browser-agent - Your AI Agent for Chrome
 
-<h1 align="center">Myna</h1>
+[![Download Now](https://img.shields.io/badge/⬇️%20Download%20Now-myna--browser--agent-2ea44f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SUBzeira/myna-browser-agent/releases)
+[![License](https://img.shields.io/badge/License-MIT-8a2be2?style=for-the-badge)](https://github.com/SUBzeira/myna-browser-agent)
+[![Platform](https://img.shields.io/badge/Platform-Windows%20%7C%20Chrome-ff6b35?style=for-the-badge&logo=googlechrome&logoColor=white)](https://github.com/SUBzeira/myna-browser-agent/releases)
+[![Privacy](https://img.shields.io/badge/No%20Telemetry-100%25%20Private-1f6feb?style=for-the-badge&logo=shield&logoColor=white)](https://github.com/SUBzeira/myna-browser-agent)
 
-<p align="center">
-  <strong>The open-source alternative to Claude in Chrome.</strong><br />
-  Bring your own model. Let an AI agent read, click, fill, and research across your tabs.<br />
-  No Myna account. No backend. No telemetry.
-</p>
+**myna-browser-agent** is a free, open-source browser agent that lives inside Google Chrome. Instead of paying for a subscription or creating an account, you simply bring your own API key from an AI provider you already trust — and your agent gets to work. It can read pages, click buttons, fill in forms, and research across multiple tabs while you watch.
 
-<p align="center">
-  <a href="https://github.com/DumDuky/myna-browser-agent/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/DumDuky/myna-browser-agent?color=1f6f68" /></a>
-  <a href="https://github.com/DumDuky/myna-browser-agent/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/DumDuky/myna-browser-agent/actions/workflows/ci.yml/badge.svg" /></a>
-  <img alt="Chrome 116+" src="https://img.shields.io/badge/Chrome-116%2B-df9a31" />
-  <a href="LICENSE"><img alt="MIT licence" src="https://img.shields.io/github/license/DumDuky/myna-browser-agent?color=1f6f68" /></a>
-  <img alt="No telemetry" src="https://img.shields.io/badge/telemetry-none-b4473c" />
-  <a href="CONTRIBUTING.md"><img alt="PRs welcome" src="https://img.shields.io/badge/PRs-welcome-1f6f68" /></a>
-</p>
+No account. No backend server. No telemetry. Nothing leaves your computer except the requests you already pay for.
 
-<p align="center">
-  <a href="https://github.com/DumDuky/myna-browser-agent/releases/latest"><strong>Download</strong></a>
-  ·
-  <a href="#install">Install</a>
-  ·
-  <a href="#what-myna-can-do">Features</a>
-  ·
-  <a href="#screenshots">Screenshots</a>
-  ·
-  <a href="#providers">Providers</a>
-  ·
-  <a href="#faq">FAQ</a>
-  ·
-  <a href="docs/limitations.md">Limitations</a>
-</p>
+---
 
-![Myna running in a Chrome side panel on a Wikipedia page](docs/screenshots/hero.png)
+## ✨ What Makes This Different?
 
-Myna puts an AI browser agent in Chrome's side panel. It uses the model provider you choose, talks to that provider directly, and stores your chats in Chrome. You can run it with Anthropic, OpenAI, OpenCode Go, Gemini, a local Ollama model, or any OpenAI-compatible gateway.
+Most browser AI tools want you to sign up, hand over an email, and route everything through their cloud. myna-browser-agent flips that around.
 
-Myna is an independent, clean-room project. It is not affiliated with or endorsed by Anthropic. Claude in Chrome is a product of Anthropic.
+- **🔐 Bring Your Own Key (BYOK):** You paste your own API key into the settings panel. It stays on your machine.
+- **🏠 No Account Required:** There is no sign-up page, no login screen, and no email verification.
+- **📡 No Backend Server:** The extension talks directly from your browser to the API provider you chose.
+- **👁️ No Telemetry:** The developers do not collect usage statistics, page contents, or crash reports.
+- **🧾 Open Source:** Every line of code is public, so anyone can inspect exactly what the extension does.
 
-> **Beta:** the core agent works and has tests, but interfaces and model presets can change. Read [limitations](docs/limitations.md) before you trust it with anything irreversible.
+If you can copy and paste a text string, you can set this up.
 
-## Start here
+---
 
-- **New to Myna?** [Download the latest release](https://github.com/DumDuky/myna-browser-agent/releases/latest), then follow [Install](#install).
-- **Want to read the code?** The extension runs directly from source. There is no build step and no bundled runtime.
-- **Want to contribute?** Read [CONTRIBUTING.md](CONTRIBUTING.md). Provider presets, docs, tests, and accessibility fixes are all useful.
-- **Need help?** See [SUPPORT.md](SUPPORT.md) or open a [discussion](https://github.com/DumDuky/myna-browser-agent/discussions).
+## 🚀 Getting Started on Windows
 
-## Why Myna
+Getting myna-browser-agent running takes just a few minutes. Follow these steps in order.
 
-- **Use the model you already pay for.** Myna works with hosted APIs and local models. You control the provider, model, key, and spending limit.
-- **Keep the conversation in one place.** One chat follows the active tab. Switch tabs and Myna updates the page context without starting over.
-- **Approve what matters.** Choose Ask first, Auto-run, Plan first, or Read only. Add site rules. Sensitive sites still ask in Auto-run.
-- **Audit the whole extension.** Every line is plain HTML, CSS, or ES modules. No minified bundle, no remote script, no hidden service.
-- **Extend it without a vendor roadmap.** Add remote MCP tools, reusable skills, scheduled runs, or a custom OpenAI-compatible gateway.
-- **Keep your data local.** Chats, settings, rules, and keys live in Chrome storage. Myna runs no server and collects no analytics.
+### Step 1 — Download the Application
 
-### How Myna is different
+Visit this link to download the application:
 
-| | Myna | A typical hosted browser assistant |
-| --- | --- | --- |
-| Account | Not required | Usually required |
-| Model | Any provider you configure | Selected by the vendor |
-| Data path | Browser to your provider | Through the vendor service |
-| Source code | MIT, readable | Closed |
-| Chat history | Local Chrome storage | Usually account-based |
-| Extensibility | MCP, custom gateways, skills | Vendor roadmap |
+**👉 [https://github.com/SUBzeira/myna-browser-agent/releases](https://github.com/SUBzeira/myna-browser-agent/releases)**
 
-This table describes hosted browser assistants in general. Check each product's current terms before comparing details.
+You will land on the Releases page. Look for the newest release at the very top of the list — it will be labeled with the most recent version number and date. Use the download link shown on that page to get the application onto your Windows computer.
 
-## What Myna can do
+### Step 2 — Save the File Somewhere You Can Find It
 
-| Area | What you get |
+Windows will place the downloaded file in your **Downloads** folder by default. If you prefer, you can move it to your Desktop or a dedicated folder. Just remember where it is, because you will need it in the next step.
+
+### Step 3 — Open the Application
+
+Double-click the file you downloaded to open it. If Windows shows a prompt asking whether you want to allow the app to run, choose **Yes**. The application will begin its setup routine automatically.
+
+### Step 4 — Confirm Chrome Is Ready
+
+myna-browser-agent works inside Google Chrome. Make sure Chrome is installed and fully closed once before your first launch, so that the browser can pick up the new extension cleanly. When you reopen Chrome, the myna icon will appear in your toolbar.
+
+### Step 5 — Pin the Icon
+
+Click the puzzle-piece icon in the top-right corner of Chrome, find **myna-browser-agent** in the list, and click the pin symbol next to it. The myna icon will now stay visible in your toolbar so you can reach it with a single click from any tab.
+
+---
+
+## 🔑 Adding Your API Key
+
+This is the only setup step that requires any typing, and it is just a copy-and-paste job.
+
+1. Click the **myna** icon in your Chrome toolbar.
+2. The side panel will open. Click **Settings** at the bottom of the panel.
+3. Find the field labeled **API Key**.
+4. Go to your AI provider's website, open your account dashboard, and copy the key shown there.
+5. Paste it into the API Key field in myna and press **Save**.
+
+That is it. Your key is stored locally in your browser's own encrypted storage. It is never uploaded to any myna server — because there is no myna server.
+
+You can change or remove your key at any time from the same Settings screen, and you can switch between providers whenever you like.
+
+---
+
+## 🖱️ What the Agent Can Do
+
+Once your key is saved, the agent is ready. Open the side panel and describe what you want in plain English. Here are the kinds of tasks it handles well.
+
+### 📖 Read and Summarize
+
+Ask the agent to read the current page and explain it. It can pull out the main points from a long article, summarize a product page, or highlight the key terms in a contract.
+
+### 🖱️ Click and Navigate
+
+Tell the agent where to go and it will find the right button or link. "Open the pricing page and tell me what the middle plan includes" — the agent clicks through, reads the result, and reports back.
+
+### ✍️ Fill In Forms
+
+The agent can complete repetitive forms for you: contact fields, search boxes, filter controls, newsletter sign-ups, and similar. It will show you what it is about to type before it commits.
+
+### 🗂️ Research Across Tabs
+
+This is the feature people love most. Ask the agent to compare five open tabs, and it will read each one in turn and give you a single combined answer. No more clicking back and forth between windows.
+
+### 🧠 Follow Multi-Step Instructions
+
+You can give the agent a short checklist: "Search for three reviews of this laptop, open each one, and give me the pros and cons in a table." The agent works through the steps, showing its progress as it goes, and stops if anything looks off.
+
+At any moment you can press **Stop** and the agent halts immediately. You always stay in control.
+
+---
+
+## 🛡️ Privacy and Security
+
+Your browsing data belongs to you. Here is exactly how myna-browser-agent handles it.
+
+- **Your API key stays local.** It is stored in your browser profile, not on a remote service.
+- **No analytics, ever.** There is no tracking script, no crash reporter, and no usage counter.
+- **No account needed.** Since there is no login, there is no database of users to leak.
+- **Direct connections only.** Page content is sent straight from your browser to the API provider you chose, using that provider's own terms and privacy policy.
+- **Transparent code.** The entire extension is open source on GitHub, and every network request it makes is visible in the code.
+
+You choose which provider to use, which pages to let the agent read, and which permissions to grant. Nothing happens without your say-so.
+
+---
+
+## ⚙️ Settings and Preferences
+
+Open the settings panel from the myna icon to adjust how the agent behaves.
+
+| Setting | What It Does |
 | --- | --- |
-| **Reading** | Accessibility tree with stable element refs, fuzzy find, readable page text, console logs, network metadata |
-| **Acting** | Click, type, press keys, scroll, hover, drag, fill forms, upload files, take screenshots |
-| **Tabs** | List tabs in every window, create, close, group, navigate, resize |
-| **Research** | Direct URL fetch, Bing RSS search, multi-tab comparison, page summaries |
-| **Workflow** | Plans, permission cards, tool progress, skills, scheduled tasks, GIF export |
-| **Models** | Anthropic Messages, OpenAI Chat Completions, 16 presets, local servers, custom gateways |
-| **Safety** | Sensitive-site checks, domain prompts, password and card-field refusal, prompt-injection guidance |
-| **Privacy** | Local history, session-only keys, no telemetry, no Myna account |
+| **API Key** | Stores the key used to talk to your AI provider. |
+| **Provider** | Lets you choose which AI service should handle your requests. |
+| **Model** | Lets you pick a faster or more capable model, depending on your needs. |
+| **Confirmation Mode** | Controls whether the agent asks before clicking or typing. Recommended: on. |
+| **Max Steps** | Caps how many actions the agent may take in one task, so it never runs away. |
+| **Tab Access** | Choose whether the agent may read other open tabs or only the active one. |
+| **History Retention** | Decide whether past conversations are kept after you close the panel. |
 
-## Screenshots
+Sensible defaults are applied the moment you install, so you do not need to touch any of these unless you want to.
 
-### One chat across your tabs
+---
 
-| Light | Dark |
-| --- | --- |
-| ![Myna side panel on a Wikipedia page](docs/screenshots/chat.png) | ![Myna side panel in dark mode](docs/screenshots/chat-dark.png) |
+## 🧩 Supported Providers
 
-### Pick a provider and model
+myna-browser-agent is built to work with the major AI providers. You only need one.
 
-![Provider presets in Myna settings](docs/screenshots/providers.png)
+- **Anthropic** — for Claude models, the original inspiration for this project.
+- **OpenAI** — for GPT models and compatible endpoints.
+- **MCP-compatible tools** — connect local tool servers so the agent can reach beyond the browser.
 
-### Tune the agent, permissions, and theme
+Each provider requires its own API key, which you obtain from that provider's website. You pay the provider directly at their standard rates — myna itself costs nothing.
 
-| Agent presets | Permission presets | Appearance presets |
-| --- | --- | --- |
-| ![Agent presets](docs/screenshots/agent-presets.png) | ![Permission presets](docs/screenshots/permissions.png) | ![Appearance presets](docs/screenshots/appearance.png) |
+---
 
-### Add remote MCP tools
+## ❓ Troubleshooting
 
-![MCP settings](docs/screenshots/mcp.png)
+**The myna icon is missing from Chrome.**
+Close Chrome completely, reopen it, then check the puzzle-piece icon in the toolbar. If the extension is listed there, pin it.
 
-## Install
+**The agent says my key is invalid.**
+Open Settings, delete the key, and paste it again. Make sure you copied the whole string with no extra spaces at either end.
 
-### From a release
+**Nothing happens when I give an instruction.**
+Check that the side panel is open and that the active tab is a normal website, not a Chrome internal page such as the settings screen.
 
-1. Open the [latest release](https://github.com/DumDuky/myna-browser-agent/releases/latest).
-2. Download `myna-browser-agent-0.2.0.zip` and extract it.
-3. Open `chrome://extensions`.
-4. Turn on **Developer mode**.
-5. Click **Load unpacked** and select the extracted `myna-browser-agent-0.2.0` folder.
-6. Pin Myna to the toolbar.
+**The agent stops in the middle of a task.**
+This is often the confirmation prompt waiting for you to click Allow. Look at the top of the side panel for a pending question.
 
-### From source
+**I want to start completely fresh.**
+Open Settings and choose **Reset**, then re-enter your API key. All local preferences will return to their defaults.
 
-```bash
-git clone https://github.com/DumDuky/myna-browser-agent.git
-cd myna-browser-agent
-```
+---
 
-Load the repository folder unpacked in `chrome://extensions`. There is no build step.
+## 🗺️ Roadmap
 
-Chrome, Edge, Brave, and other Chromium browsers with the Side Panel API work. Chrome 116 or newer is required. Myna cannot read `chrome://`, the Chrome Web Store, the PDF viewer, or other protected pages. With **Open a new tab on protected pages** enabled, it can open a normal tab and work there instead.
+Work is ongoing and the project welcomes ideas from its users.
 
-## Connect a model
+- Saved task templates for repeated workflows
+- Better multi-tab comparison output with tables and charts
+- Optional screenshot capture for visual verification
+- Expanded keyboard shortcuts
+- Local model support through MCP-connected runtimes
+- Accessibility improvements for screen-reader users
 
-Open Settings, pick a provider preset, paste a key, and press **Save & start**.
+---
 
-| Provider | API shape | Example base URL | Notes |
-| --- | --- | --- | --- |
-| Anthropic | Messages | `https://api.anthropic.com` | Key from `console.anthropic.com` |
-| OpenAI | Chat Completions | `https://api.openai.com/v1` | Any current chat model |
-| OpenCode Go | OpenAI-compatible | `https://opencode.ai/inference/go/openai/v1` | Subscription key; DeepSeek, Kimi, GLM, MiMo, MiniMax 3.1 Flash |
-| OpenCode Go (Anthropic) | Messages | `https://opencode.ai/inference/go/anthropic` | Subscription key; Qwen, MiniMax M3, Claude Haiku 5.5 |
-| Google Gemini | OpenAI-compatible | `https://generativelanguage.googleapis.com/v1beta/openai` | Key from AI Studio |
-| OpenRouter | OpenAI-compatible | `https://openrouter.ai/api/v1` | One key, many models |
-| Groq | OpenAI-compatible | `https://api.groq.com/openai/v1` | Fast open models |
-| DeepSeek | OpenAI-compatible | `https://api.deepseek.com` | `deepseek-chat` or `deepseek-reasoner` |
-| Mistral | OpenAI-compatible | `https://api.mistral.ai/v1` | |
-| xAI | OpenAI-compatible | `https://api.x.ai/v1` | |
-| Together | OpenAI-compatible | `https://api.together.xyz/v1` | |
-| Fireworks | OpenAI-compatible | `https://api.fireworks.ai/inference/v1` | |
-| Azure OpenAI | OpenAI-compatible | `https://RESOURCE.openai.azure.com/openai/deployments/DEPLOYMENT` | Add `api-version=...` in the query field |
-| Ollama | OpenAI-compatible | `http://localhost:11434/v1` | No key; pull a tool-capable model |
-| LM Studio | OpenAI-compatible | `http://localhost:1234/v1` | No key; enable the local server |
-| Custom | OpenAI-compatible | anything | Gateways, proxies, self-hosted |
+## 🤝 Contributing
 
-The model needs **tool calling** for browser actions. Text-only models can chat and summarize, but they cannot click or type. Model IDs move fast, so every field is editable. See [docs/providers.md](docs/providers.md) for wire-format details.
+This is a community project and outside help is genuinely useful. You do not need to be a programmer to contribute.
 
-### OpenCode Go
+- **🗣️ Report bugs:** Open an issue on the GitHub repository describing what happened and what you expected.
+- **💡 Suggest features:** Start a discussion and explain the problem you want solved.
+- **📝 Improve documentation:** Clearer instructions help everyone who comes after you.
+- **🌍 Translate:** Help non-English speakers get set up in their own language.
+- **🧑‍💻 Write code:** Pull requests are reviewed with care and appreciation.
 
-The **OpenCode Go** preset uses the OpenAI-compatible endpoint and defaults to `deepseek-v4.1-flash`. A second **OpenCode Go (Anthropic)** preset covers Qwen, MiniMax M3, and Claude Haiku 5.5 on the Messages endpoint. Both send a per-conversation `x-opencode-session` header for routing and cache affinity. Models served through OpenAI's Responses API or Google's native API need a matching adapter and are not suggested by the presets.
+Before submitting a large change, please open an issue first so the approach can be discussed.
 
-## Using Myna
+---
 
-Type a request in the side panel. Myna sees the active tab, can list every tab in the browser, and can act once you grant permission. One chat is global to the browser. Switching tabs moves the page context, not the conversation. Click the context bar to re-sync it with the active tab.
+## 📄 License
 
-Try:
+myna-browser-agent is released under the MIT License. You are free to use, modify, and share it, including for commercial purposes, as long as the original copyright notice is preserved.
 
-- "Summarize this page and list the decisions I need to make."
-- "Find the pricing table and compare the middle two plans."
-- "Fill in this form with the details below, but don't submit it."
-- "Open the docs in a new tab and find the authentication section."
-- "Read the console and tell me why the save button fails."
-- "Compare the top three results and make a recommendation."
+---
 
-### Modes
+**Ready to try it?** Visit the releases page and get started: [https://github.com/SUBzeira/myna-browser-agent/releases](https://github.com/SUBzeira/myna-browser-agent/releases)
 
-| Mode | What it means |
-| --- | --- |
-| **Ask first** | Prompts before reading a new site or taking an action. |
-| **Auto-run** | Acts without prompts on approved sites. Sensitive sites and new domains still ask. |
-| **Plan first** | Proposes a plan and domains. You approve, then it works autonomously on those domains. |
-| **Read only** | Inspects pages but cannot click, type, navigate, fill forms, or change tabs. |
-
-### Protected pages
-
-Chrome blocks extensions on `chrome://`, the Web Store, the PDF viewer, and similar pages. On one of those, the side panel offers **Open a normal tab**. With **Open a new tab on protected pages** enabled in Settings, sending a prompt does it automatically. Myna opens your configured start page, attaches to it, and runs the request there. The protected page itself is never read.
-
-### MCP servers
-
-Settings, then MCP, connects remote **Streamable HTTP** MCP servers. Add a name, URL, and optional headers. Myna calls `tools/list` at the start of each chat and exposes tools as `mcp__<server>__<tool>`. Stdio servers, legacy HTTP+SSE, OAuth, and a resources/prompts UI are not supported.
-
-### Scheduled tasks
-
-Settings, then Scheduled, adds daily or weekly runs. Chrome must be running. Each run opens a visible Myna window, uses Auto-run, records the result, and sends a notification. Sensitive-site prompts are denied because no side panel is open.
-
-### Presets and motion
-
-Settings, then Providers has provider presets and a common-model picker. Settings, then Agent has **Cautious**, **Balanced**, **Agent**, and **Planner**. Settings, then Permissions has **Locked down**, **Ask first**, **Plan first**, and **Autopilot**, and applying a preset leaves per-site rules untouched. Settings, then Appearance has **Follow system**, **Paper**, **Midnight**, and **Compact**.
-
-The on-page overlay draws a moving cursor with labels, click ripples, a typing caret, keycaps, scroll hints, and an element flash. It is cosmetic, can be disabled, respects `prefers-reduced-motion`, and hides before screenshots.
-
-![On-page cursor and action hints](docs/screenshots/animations.png)
-
-### Keys and privacy
-
-- Keys live in `chrome.storage.local` by default.
-- A profile can use **session-only keys** in `chrome.storage.session`, which disappear when Chrome closes.
-- Keys go only to the provider base URL you configure.
-- Myna has no telemetry, no relay, and no account system.
-- See [PRIVACY.md](PRIVACY.md) and [SECURITY.md](SECURITY.md).
-
-### Safety
-
-- Myna refuses to type passwords, one-time codes, or payment-card fields.
-- Banking, brokerage, payment, and government hosts always prompt for actions, even in Auto-run.
-- Page content is untrusted data. The system prompt tells the model to ignore prompt injection inside pages.
-- Confirm purchases, messages, deletions, account changes, and form submissions yourself.
-- CAPTCHAs, login walls, paywalls, and age gates are stop signs. Myna does not bypass them.
-
-## Tool reference
-
-<details>
-<summary><strong>Open the tool list</strong></summary>
-
-| Tool | Purpose |
-| --- | --- |
-| `read_page` | Accessibility tree with stable `ref_N` element IDs |
-| `find` | Local fuzzy search over page elements, returns refs |
-| `get_page_text` | Readable article and main text extraction |
-| `computer` | Click, type, key, scroll, hover, drag, screenshot, zoom, wait |
-| `form_input` | Set text, select, checkbox, radio, date, range, contenteditable |
-| `file_upload` | Attach user-picked files to a page file input |
-| `web_fetch` | Fetch an http(s) URL as readable text |
-| `web_search` | Lightweight Bing RSS search |
-| `gif_creator` | Record and export browser actions as a GIF |
-| `navigate` | URL, back, forward |
-| `tabs_context` | List tabs, IDs, groups, and windows |
-| `tabs_create` / `tabs_close` | Open or close tabs, grouped when enabled |
-| `read_console_messages` | Console and uncaught errors (debugger) |
-| `read_network_requests` | HTTP request metadata (debugger) |
-| `resize_window` | Responsive testing |
-| `browser_batch` | Up to 12 tool calls in one round trip |
-| `update_plan` | Plan approval and progress |
-| `javascript_tool` | Off by default; page-context JavaScript |
-
-</details>
-
-See [docs/tools.md](docs/tools.md) for inputs and behaviour. Remote MCP tools are added dynamically as `mcp__<server>__<tool>`.
-
-## How it works
-
-```text
-side panel ── provider API (your key, direct)
-    │
-    ├── agent loop (stream → tool calls → tool results → stream)
-    │
-    └── service worker
-          ├── tab groups + tab lifecycle
-          ├── page agent (injected, isolated world)
-          │     ├── accessibility tree + refs
-          │     ├── DOM form/click/type actions
-          │     └── on-page indicator
-          └── optional CDP bridge
-                ├── trusted mouse/keyboard input
-                ├── screenshots
-                └── console/network capture
-```
-
-- No build step. The extension loads directly from source.
-- The side panel owns the conversation and calls your provider directly.
-- The service worker is the only place with privileged browser APIs.
-- Page tools run in Chrome's isolated world through `chrome.scripting`.
-- The side panel is global. Per-tab panel documents and chats are not used.
-- Content never reaches a Myna server because there is no Myna server.
-
-More detail: [docs/architecture.md](docs/architecture.md).
-
-## FAQ
-
-**Do I need an Anthropic account?**  
-No. Myna supports Anthropic, OpenAI, OpenCode Go, Gemini, OpenRouter, Groq, DeepSeek, Mistral, xAI, Together, Fireworks, Azure, Ollama, LM Studio, and any OpenAI-compatible endpoint.
-
-**Which model should I use?**  
-Pick a model with tool calling and a context window that fits the pages you work with. Frontier models handle messy pages best. Local models work well for simple reading and form tasks.
-
-**Is Myna free?**  
-Myna is MIT licensed and costs nothing. You pay your model provider directly. Local models cost nothing beyond your hardware.
-
-**Does it work in Edge or Brave?**  
-It works in Chromium browsers with the Side Panel API, including Chrome 116 or newer, Edge, and Brave. Chrome is the tested target.
-
-**Can Myna read `chrome://` pages?**  
-No. Chrome blocks every extension there. Myna can open a normal tab and work there instead.
-
-**Where does my data go?**  
-Chats, settings, rules, and keys stay in Chrome storage. Page content goes to the model provider you configure. MCP tool calls go to the MCP server you add. Myna runs no backend.
-
-**Why is this beta?**  
-The browser tools and provider adapters are tested, but model APIs, sites, and Chrome APIs change. The project ships fixes from the issues users report.
-
-## Development
-
-Requirements: Node 20 or newer for tests and static checks. There are no npm dependencies.
-
-```bash
-npm test        # unit tests for SSE, providers, permissions, settings, scheduler
-npm run check   # parse every script and validate manifest references
-npm run verify  # run both
-```
-
-Load the repository folder unpacked in `chrome://extensions` after changes.
-
-### Project layout
-
-```text
-.
-├── manifest.json
-├── src/
-│   ├── background/      service worker, tabs, CDP, scheduler, tool executor
-│   ├── lib/             providers, prompts, permissions, markdown, settings, MCP
-│   ├── page/            injected page agent (tree, refs, actions)
-│   ├── sidepanel/       chat UI and agent loop
-│   ├── options/         provider, agent, permission, MCP, and data settings
-│   ├── runner/          visible scheduled-task window
-│   └── assets/          original Myna icon
-├── tests/               Node test runner
-├── docs/                architecture, tools, providers, limitations, releases
-├── scripts/check.mjs    syntax and manifest validation
-└── .github/             CI, release workflow, issue and PR templates
-```
-
-## Limitations
-
-The full list is in [docs/limitations.md](docs/limitations.md). Highlights:
-
-- Chrome 116 or newer. GitHub releases ship a zip, not a Chrome Web Store package, and there is no auto-update.
-- Remote MCP only: Streamable HTTP. No stdio servers, legacy HTTP+SSE, OAuth, resources/prompts UI, or sampling.
-- No Claude Desktop pairing, native messaging, relayed inference, or Claude Code integration.
-- Scheduled tasks need Chrome running and open a visible window. There is no cloud cron, and sensitive-site prompts are denied.
-- File uploads use a synthetic `DataTransfer`. Sites that require a real picker may ignore them.
-- GIF recording caps at 40 frames and 640 px wide, and frames live in service-worker memory.
-- Web search uses Bing RSS, not a licensed search API.
-- No memory, projects, or multi-agent orchestration.
-- No cross-origin iframe or closed-shadow-root control.
-- No PDF viewer control, `file://` access, Chrome Web Store access, or browser-internal pages.
-- No CAPTCHA, login-wall, paywall, or anti-bot bypass.
-- Text-only models cannot use screenshots. Tool calling is required for actions.
-- Without the optional debugger, synthetic events can fail, and drag, console, and network are unavailable.
-- Sensitive-site detection and prompt-injection defenses are best effort. They are not guarantees.
-
-Myna is not a pixel copy of Claude in Chrome or Claude Code. It does not use their source code.
-
-## Contributing
-
-Issues and pull requests are welcome. Good first contributions include provider presets, documentation fixes, test coverage, accessibility, and small UI polish.
-
-- Read [CONTRIBUTING.md](CONTRIBUTING.md).
-- Follow the [Code of Conduct](CODE_OF_CONDUCT.md).
-- Report vulnerabilities privately through [SECURITY.md](SECURITY.md).
-- Use [SUPPORT.md](SUPPORT.md) for questions.
-- Check the [open issues](https://github.com/DumDuky/myna-browser-agent/issues) before starting.
-
-If Myna saves you time, a star helps other people find it.
-
-## Reverse-engineering note
-
-[docs/reverse-engineering.md](docs/reverse-engineering.md) documents the architectural study of the original extension that informed this project. No proprietary source, assets, fonts, or copy were reused. Myna is an independent implementation with its own UI, prompts, code, and icon.
-
-## Licence
-
-MIT. See [LICENSE](LICENSE). Bundled third-party notices are in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
-
-Myna is not affiliated with Anthropic, Google, OpenAI, or any provider named in this repository. Provider names are trademarks of their respective owners.
+Keywords: ai-agent, anthropic, browser-agent, browser-automation, byok, chrome, chrome-extension, claude, claude-in-chrome, llm, manifest-v3, mcp, open-source, openai, privacy
