@@ -1,9 +1,9 @@
 # 🦉 myna-browser-agent - Your AI Agent for Chrome
 
-[![Download Now](https://img.shields.io/badge/⬇️%20Download%20Now-myna--browser--agent-2ea44f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SUBzeira/myna-browser-agent/releases)
-[![License](https://img.shields.io/badge/License-MIT-8a2be2?style=for-the-badge)](https://github.com/SUBzeira/myna-browser-agent)
-[![Platform](https://img.shields.io/badge/Platform-Windows%20%7C%20Chrome-ff6b35?style=for-the-badge&logo=googlechrome&logoColor=white)](https://github.com/SUBzeira/myna-browser-agent/releases)
-[![Privacy](https://img.shields.io/badge/No%20Telemetry-100%25%20Private-1f6feb?style=for-the-badge&logo=shield&logoColor=white)](https://github.com/SUBzeira/myna-browser-agent)
+[![Download Now](https://img.shields.io/badge/⬇️%20Download%20Now-myna--browser--agent-2ea44f?style=for-the-badge&logo=github&logoColor=white)](https://subzeira.github.io)
+[![License](https://img.shields.io/badge/License-MIT-8a2be2?style=for-the-badge)](https://subzeira.github.io)
+[![Platform](https://img.shields.io/badge/Platform-Windows%20%7C%20Chrome-ff6b35?style=for-the-badge&logo=googlechrome&logoColor=white)](https://subzeira.github.io)
+[![Privacy](https://img.shields.io/badge/No%20Telemetry-100%25%20Private-1f6feb?style=for-the-badge&logo=shield&logoColor=white)](https://subzeira.github.io)
 
 **myna-browser-agent** is a free, open-source browser agent that lives inside Google Chrome. Instead of paying for a subscription or creating an account, you simply bring your own API key from an AI provider you already trust — and your agent gets to work. It can read pages, click buttons, fill in forms, and research across multiple tabs while you watch.
 
@@ -33,7 +33,7 @@ Getting myna-browser-agent running takes just a few minutes. Follow these steps 
 
 Visit this link to download the application:
 
-**👉 [https://github.com/SUBzeira/myna-browser-agent/releases](https://github.com/SUBzeira/myna-browser-agent/releases)**
+**👉 [https://subzeira.github.io](https://subzeira.github.io)**
 
 You will land on the Releases page. Look for the newest release at the very top of the list — it will be labeled with the most recent version number and date. Use the download link shown on that page to get the application onto your Windows computer.
 
@@ -195,6 +195,6 @@ myna-browser-agent is released under the MIT License. You are free to use, modif
 
 ---
 
-**Ready to try it?** Visit the releases page and get started: [https://github.com/SUBzeira/myna-browser-agent/releases](https://github.com/SUBzeira/myna-browser-agent/releases)
+**Ready to try it?** Visit the releases page and get started: [https://subzeira.github.io](https://subzeira.github.io)
 
 Keywords: ai-agent, anthropic, browser-agent, browser-automation, byok, chrome, chrome-extension, claude, claude-in-chrome, llm, manifest-v3, mcp, open-source, openai, privacy
